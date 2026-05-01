@@ -1,0 +1,18 @@
+flowchart LR
+    restaurant["Ресторан<br/>ID ресторана<br/>Название<br/>Адрес<br/>Кухня<br/>Время работы<br/>Рейтинг"]
+    table["Столик<br/>ID столика<br/>ID ресторана (FK)<br/>Номер столика<br/>Количество мест<br/>Расположение"]
+    client["Клиент<br/>ID клиента<br/>ФИО<br/>Телефон<br/>Email"]
+    user["Пользователь<br/>ID пользователя<br/>Логин<br/>Пароль<br/>Роль<br/>ID клиента (FK)"]
+    reservation["Бронирование<br/>ID бронирования<br/>ID столика (FK)<br/>ID клиента (FK)<br/>Дата бронирования<br/>Время начала<br/>Время окончания<br/>Количество гостей<br/>Статус<br/>Комментарий"]
+    dish["Блюдо<br/>ID блюда<br/>ID ресторана (FK)<br/>Название<br/>Описание<br/>Цена<br/>Калорийность"]
+    reservationDish["Состав бронирования<br/>ID бронирования (FK)<br/>ID блюда (FK)"]
+    image["Изображение ресторана<br/>ID изображения<br/>ID ресторана (FK)<br/>URL изображения<br/>Путь хранения<br/>Имя файла"]
+
+    restaurant --> table
+    restaurant --> dish
+    restaurant --> image
+    table --> reservation
+    client --> reservation
+    client --> user
+    reservation --> reservationDish
+    dish --> reservationDish

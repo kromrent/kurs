@@ -1,0 +1,9 @@
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+backend/target/
+uploads/
+~$*.docx
+.idea/
+.vscode/
+*.iml

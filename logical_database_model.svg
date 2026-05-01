@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="800" viewBox="0 0 1350 800">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="5" dy="5" stdDeviation="0" flood-color="#9a9a9a" flood-opacity="0.9"/>
+    </filter>
+    <style>
+      .entity { fill: #ffffff; stroke: #4d4d4d; stroke-width: 2; filter: url(#shadow); }
+      .header { fill: #f2f2f2; stroke: #4d4d4d; stroke-width: 2; }
+      .line { stroke: #4d4d4d; stroke-width: 2; fill: none; }
+      .dot { fill: #000000; }
+      .title { font: 700 23px Arial, sans-serif; fill: #111111; }
+      .text { font: 20px Arial, sans-serif; fill: #111111; }
+      .rel { font: 700 18px Arial, sans-serif; fill: #111111; }
+    </style>
+  </defs>
+
+  <rect width="1350" height="800" fill="#ffffff"/>
+
+  <!-- Ресторан -->
+  <text x="540" y="34" class="title">Ресторан</text>
+  <rect x="500" y="50" width="300" height="172" rx="0" class="entity"/>
+  <rect x="500" y="50" width="300" height="46" class="header"/>
+  <text x="516" y="80" class="text">ID ресторана</text>
+  <line x1="500" y1="96" x2="800" y2="96" class="line"/>
+  <text x="516" y="126" class="text">Название</text>
+  <text x="516" y="153" class="text">Адрес</text>
+  <text x="516" y="180" class="text">Кухня</text>
+  <text x="516" y="207" class="text">Рейтинг</text>
+
+  <!-- Изображение ресторана -->
+  <text x="955" y="34" class="title">Изображение ресторана</text>
+  <rect x="940" y="50" width="330" height="172" rx="0" class="entity"/>
+  <rect x="940" y="50" width="330" height="46" class="header"/>
+  <text x="956" y="80" class="text">ID изображения</text>
+  <line x1="940" y1="96" x2="1270" y2="96" class="line"/>
+  <text x="956" y="126" class="text">ID ресторана (FK)</text>
+  <text x="956" y="153" class="text">URL изображения</text>
+  <text x="956" y="180" class="text">Путь хранения</text>
+  <text x="956" y="207" class="text">Имя файла</text>
+
+  <!-- Столик -->
+  <text x="95" y="248" class="title">Столик</text>
+  <rect x="60" y="265" width="290" height="172" rx="0" class="entity"/>
+  <rect x="60" y="265" width="290" height="46" class="header"/>
+  <text x="76" y="295" class="text">ID столика</text>
+  <line x1="60" y1="311" x2="350" y2="311" class="line"/>
+  <text x="76" y="341" class="text">ID ресторана (FK)</text>
+  <text x="76" y="368" class="text">Номер столика</text>
+  <text x="76" y="395" class="text">Количество мест</text>
+  <text x="76" y="422" class="text">Расположение</text>
+
+  <!-- Бронирование -->
+  <text x="455" y="288" class="title">Бронирование</text>
+  <rect x="420" y="305" width="330" height="252" rx="0" class="entity"/>
+  <rect x="420" y="305" width="330" height="46" class="header"/>
+  <text x="436" y="335" class="text">ID бронирования</text>
+  <line x1="420" y1="351" x2="750" y2="351" class="line"/>
+  <text x="436" y="381" class="text">ID столика (FK)</text>
+  <text x="436" y="408" class="text">ID клиента (FK)</text>
+  <text x="436" y="435" class="text">Дата бронирования</text>
+  <text x="436" y="462" class="text">Время начала</text>
+  <text x="436" y="489" class="text">Время окончания</text>
+  <text x="436" y="516" class="text">Количество гостей</text>
+  <text x="436" y="543" class="text">Статус</text>
+
+  <!-- Блюдо -->
+  <text x="1030" y="248" class="title">Блюдо</text>
+  <rect x="975" y="265" width="300" height="199" rx="0" class="entity"/>
+  <rect x="975" y="265" width="300" height="46" class="header"/>
+  <text x="991" y="295" class="text">ID блюда</text>
+  <line x1="975" y1="311" x2="1275" y2="311" class="line"/>
+  <text x="991" y="341" class="text">ID ресторана (FK)</text>
+  <text x="991" y="368" class="text">Название</text>
+  <text x="991" y="395" class="text">Описание</text>
+  <text x="991" y="422" class="text">Цена</text>
+  <text x="991" y="449" class="text">Калорийность</text>
+
+  <!-- Состав бронирования -->
+  <text x="815" y="552" class="title">Состав бронирования</text>
+  <rect x="805" y="570" width="330" height="118" rx="0" class="entity"/>
+  <rect x="805" y="570" width="330" height="46" class="header"/>
+  <text x="821" y="600" class="text">ID бронирования (FK)</text>
+  <line x1="805" y1="616" x2="1135" y2="616" class="line"/>
+  <text x="821" y="646" class="text">ID блюда (FK)</text>
+
+  <!-- Клиент -->
+  <text x="95" y="584" class="title">Клиент</text>
+  <rect x="60" y="602" width="290" height="145" rx="0" class="entity"/>
+  <rect x="60" y="602" width="290" height="46" class="header"/>
+  <text x="76" y="632" class="text">ID клиента</text>
+  <line x1="60" y1="648" x2="350" y2="648" class="line"/>
+  <text x="76" y="678" class="text">ФИО</text>
+  <text x="76" y="705" class="text">Телефон</text>
+  <text x="76" y="732" class="text">Email</text>
+
+  <!-- Пользователь -->
+  <text x="450" y="612" class="title">Пользователь</text>
+  <rect x="420" y="630" width="300" height="145" rx="0" class="entity"/>
+  <rect x="420" y="630" width="300" height="46" class="header"/>
+  <text x="436" y="660" class="text">ID пользователя</text>
+  <line x1="420" y1="676" x2="720" y2="676" class="line"/>
+  <text x="436" y="706" class="text">Логин</text>
+  <text x="436" y="733" class="text">Пароль</text>
+  <text x="436" y="760" class="text">Роль, ID клиента (FK)</text>
+
+  <!-- Связи -->
+  <path d="M500 155 H350 V350" class="line"/>
+  <circle cx="500" cy="155" r="7" class="dot"/>
+  <circle cx="350" cy="350" r="7" class="dot"/>
+  <text x="473" y="145" class="rel">1</text>
+  <text x="360" y="342" class="rel">M</text>
+
+  <path d="M800 155 H940" class="line"/>
+  <circle cx="800" cy="155" r="7" class="dot"/>
+  <circle cx="940" cy="155" r="7" class="dot"/>
+  <text x="812" y="145" class="rel">1</text>
+  <text x="913" y="145" class="rel">M</text>
+
+  <path d="M800 180 H915 V365 H975" class="line"/>
+  <circle cx="800" cy="180" r="7" class="dot"/>
+  <circle cx="975" cy="365" r="7" class="dot"/>
+  <text x="812" y="207" class="rel">1</text>
+  <text x="947" y="356" class="rel">M</text>
+
+  <path d="M350 385 H420" class="line"/>
+  <circle cx="350" cy="385" r="7" class="dot"/>
+  <circle cx="420" cy="385" r="7" class="dot"/>
+  <text x="362" y="376" class="rel">1</text>
+  <text x="393" y="376" class="rel">M</text>
+
+  <path d="M350 675 H385 V410 H420" class="line"/>
+  <circle cx="350" cy="675" r="7" class="dot"/>
+  <circle cx="420" cy="410" r="7" class="dot"/>
+  <text x="362" y="665" class="rel">1</text>
+  <text x="392" y="401" class="rel">M</text>
+
+  <path d="M350 705 H420" class="line"/>
+  <circle cx="350" cy="705" r="7" class="dot"/>
+  <circle cx="420" cy="705" r="7" class="dot"/>
+  <text x="362" y="696" class="rel">1</text>
+  <text x="393" y="696" class="rel">1</text>
+
+  <path d="M750 475 H790 V629 H805" class="line"/>
+  <circle cx="750" cy="475" r="7" class="dot"/>
+  <circle cx="805" cy="629" r="7" class="dot"/>
+  <text x="762" y="466" class="rel">1</text>
+  <text x="774" y="620" class="rel">M</text>
+
+  <path d="M1125 464 V570" class="line"/>
+  <circle cx="1125" cy="464" r="7" class="dot"/>
+  <circle cx="1125" cy="570" r="7" class="dot"/>
+  <text x="1137" y="487" class="rel">1</text>
+  <text x="1137" y="560" class="rel">M</text>
+</svg>
